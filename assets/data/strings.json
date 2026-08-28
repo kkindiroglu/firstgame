@@ -1,0 +1,26 @@
+{
+  "tr": {
+    "appTitle": "Kaan's App",
+    "start": "Başla",
+    "soundOn": "Ses Aç",
+    "soundOff": "Ses Kapat",
+    "howToPlay": "Nasıl Oynanır?",
+    "language": "Dil Seçeneği",
+    "howToPlayTitle": "Nasıl Oynanır?",
+    "howToPlayText": "Beğenirsen sağa, beğenmezsen sola kaydır.",
+    "chooseLanguage": "Dil Seç",
+    "noMorePhotos": "Başka fotoğraf kalmadı!"
+  },
+  "en": {
+    "appTitle": "Kaan's App",
+    "start": "Start",
+    "soundOn": "Sound On",
+    "soundOff": "Sound Off",
+    "howToPlay": "How to play?",
+    "language": "Language",
+    "howToPlayTitle": "How To Play",
+    "howToPlayText": "Swipe right if you like it, swipe left if you don't.",
+    "chooseLanguage": "Choose Language",
+    "noMorePhotos": "No more photos!"
+  }
+}
